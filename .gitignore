@@ -1,0 +1,587 @@
+# ===============================================
+# Student Management System - Git Ignore File
+# ===============================================
+# Multi-technology project: Java, React, Next.js, Rust
+# Generated on October 6, 2025
+
+# ===============================================
+# JAVA & MAVEN
+# ===============================================
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files
+*.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Virtual machine crash logs
+hs_err_pid*
+replay_pid*
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Maven Wrapper (keep the jar file)
+!/.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# ===============================================
+# SPRING BOOT
+# ===============================================
+
+# Spring Boot build info
+/build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Spring Boot DevTools
+spring-boot-devtools.properties
+
+# Application properties (keep template versions)
+# Uncomment if you have sensitive data in application.properties
+# application.properties
+# application-*.properties
+
+# ===============================================
+# NODE.JS & NPM/YARN (React & Next.js Frontends)
+# ===============================================
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Grunt intermediate storage
+.grunt
+
+# Bower dependency directory (https://bower.io/)
+bower_components
+
+# node-waf configuration
+.lock-wscript
+
+# Compiled binary addons (https://nodejs.org/api/addons.html)
+build/Release
+
+# Dependency directories
+jspm_packages/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variable files
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+out
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Gatsby files
+.cache/
+
+# Vuepress build output
+.vuepress/dist
+
+# Serverless directories
+.serverless/
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# yarn v2
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# ===============================================
+# REACT SPECIFIC
+# ===============================================
+
+# React build output
+frontend/build/
+frontend/dist/
+
+# React development
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Storybook build outputs
+storybook-static
+
+# ===============================================
+# NEXT.JS SPECIFIC
+# ===============================================
+
+# Next.js build output
+nextjs-frontend/.next/
+nextjs-frontend/out/
+nextjs-frontend/build/
+nextjs-frontend/dist/
+
+# Next.js cache
+nextjs-frontend/.next/cache/
+
+# Next.js environment files
+nextjs-frontend/.env
+nextjs-frontend/.env.local
+nextjs-frontend/.env.development.local
+nextjs-frontend/.env.test.local
+nextjs-frontend/.env.production.local
+
+# Vercel deployment
+.vercel
+
+# ===============================================
+# RUST
+# ===============================================
+
+# Rust build output
+rust-security-service/target/
+rust-security-service/Cargo.lock
+
+# Rust debug info
+**/*.pdb
+
+# Rust backup files
+**/*.rs.bk
+
+# ===============================================
+# DATABASE FILES
+# ===============================================
+
+# H2 Database files
+*.h2.db
+*.trace.db
+*.lock.db
+*.mv.db
+
+# SQLite files
+*.sqlite
+*.sqlite3
+*.db
+
+# MongoDB data
+mongodb/data/
+mongodb/logs/
+
+# Database logs
+db.log
+database.log
+
+# ===============================================
+# IDE & EDITOR FILES
+# ===============================================
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.loadpath
+.recommenders
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+
+# Local History for Visual Studio Code
+.history/
+
+# Built Visual Studio Code Extensions
+*.vsix
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Atom
+.atom/
+
+# ===============================================
+# OPERATING SYSTEM FILES
+# ===============================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ===============================================
+# DOCKER & CONTAINERIZATION
+# ===============================================
+
+# Docker
+Dockerfile.local
+docker-compose.override.yml
+.dockerignore.local
+
+# Kubernetes
+*.kubeconfig
+
+# ===============================================
+# SECURITY & CREDENTIALS
+# ===============================================
+
+# API Keys and Secrets
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+.secrets/
+
+# JWT Secrets
+jwt-secret.txt
+private-key.pem
+public-key.pem
+
+# Environment files with secrets
+.env.secret
+.env.production
+config/secrets.yml
+
+# ===============================================
+# LOGS & TEMPORARY FILES
+# ===============================================
+
+# Application logs
+logs/
+*.log
+log/
+application.log
+error.log
+access.log
+debug.log
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+
+# Cache directories
+.cache/
+.tmp/
+.temp/
+
+# ===============================================
+# BUILD & DEPLOYMENT
+# ===============================================
+
+# Build artifacts
+build/
+dist/
+out/
+public/build/
+
+# Deployment artifacts
+deploy/
+deployment/
+*.deploy
+*.war
+*.ear
+
+# CI/CD artifacts
+.github/workflows/secrets/
+.circleci/config.local.yml
+.travis.yml.local
+
+# ===============================================
+# TESTING
+# ===============================================
+
+# Test results
+test-results/
+test-reports/
+coverage/
+.nyc_output/
+junit.xml
+*.test-results.xml
+
+# Jest
+jest.config.local.js
+coverage/
+
+# Cypress
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# ===============================================
+# PACKAGE MANAGERS
+# ===============================================
+
+# npm
+package-lock.json.backup
+npm-shrinkwrap.json
+
+# Yarn
+yarn.lock.backup
+.yarn/
+.pnp.*
+
+# pnpm
+pnpm-lock.yaml.backup
+
+# ===============================================
+# DEVELOPMENT TOOLS
+# ===============================================
+
+# Postman
+*.postman_environment
+*.postman_globals
+newman/
+
+# Swagger/OpenAPI
+swagger-ui/
+api-docs/
+
+# Monitoring
+monitoring/
+metrics/
+
+# ===============================================
+# PROJECT SPECIFIC
+# ===============================================
+
+# Student Management System specific ignores
+student-data/
+uploads/
+documents/
+reports/
+backups/
+
+# Configuration overrides
+config/local/
+settings/local/
+
+# Development databases
+dev-db/
+test-db/
+
+# Local configuration files
+local.properties
+local-config.json
+dev-settings.xml
+
+# ===============================================
+# DOCUMENTATION BUILDS
+# ===============================================
+
+# Generated documentation
+docs/build/
+docs/_build/
+docs/dist/
+site/
+
+# Javadoc
+javadoc/
+apidocs/
+
+# ===============================================
+# IGNORE EXCEPTIONS
+# ===============================================
+
+# Keep certain files that might be ignored by default
+!.gitkeep
+!.env.example
+!.env.template
+!docker-compose.yml
+!Dockerfile
+!README.md
+!LICENSE
+!CHANGELOG.md
+
+# Keep Maven wrapper files
+!.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+!mvnw
+!mvnw.cmd
+
+# Keep important configuration templates
+!src/main/resources/application.properties.example
+!src/main/resources/application-example.yml
+
+# Keep sample/template files
+!**/sample/
+!**/template/
+!**/example/
+
+# ===============================================
+# END OF GITIGNORE
+# ===============================================

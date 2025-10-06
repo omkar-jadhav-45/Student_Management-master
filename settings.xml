@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 
+          https://maven.apache.org/xsd/settings-1.0.0.xsd">
+
+    <mirrors>
+        <mirror>
+            <id>central-https</id>
+            <mirrorOf>central</mirrorOf>
+            <name>Maven Central Repository (HTTPS)</name>
+            <url>https://repo1.maven.org/maven2</url>
+        </mirror>
+        <mirror>
+            <id>spring-io</id>
+            <mirrorOf>spring-releases</mirrorOf>
+            <name>Spring IO Repository</name>
+            <url>https://repo.spring.io/release</url>
+        </mirror>
+    </mirrors>
+
+    <profiles>
+        <profile>
+            <id>ssl-fix</id>
+            <activation>
+                <activeByDefault>true</activeByDefault>
+            </activation>
+            <properties>
+                <maven.wagon.http.ssl.insecure>false</maven.wagon.http.ssl.insecure>
+                <maven.wagon.http.ssl.allowall>false</maven.wagon.http.ssl.allowall>
+                <maven.wagon.http.ssl.ignore.validity.dates>false</maven.wagon.http.ssl.ignore.validity.dates>
+            </properties>
+            <repositories>
+                <repository>
+                    <id>central</id>
+                    <url>https://repo1.maven.org/maven2</url>
+                    <releases>
+                        <enabled>true</enabled>
+                    </releases>
+                    <snapshots>
+                        <enabled>false</enabled>
+                    </snapshots>
+                </repository>
+            </repositories>
+            <pluginRepositories>
+                <pluginRepository>
+                    <id>central</id>
+                    <url>https://repo1.maven.org/maven2</url>
+                    <releases>
+                        <enabled>true</enabled>
+                    </releases>
+                    <snapshots>
+                        <enabled>false</enabled>
+                    </snapshots>
+                </pluginRepository>
+            </pluginRepositories>
+        </profile>
+    </profiles>
+</settings>

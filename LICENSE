@@ -1,0 +1,341 @@
+MIT License
+
+Copyright (c) 2025 Student Management System Project
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+
+THIRD-PARTY LICENSES AND ACKNOWLEDGMENTS
+
+This project incorporates several open-source libraries and frameworks.
+The following is a list of these dependencies and their respective licenses:
+
+================================================================================
+
+JAVA DEPENDENCIES:
+
+Spring Boot Framework
+- License: Apache License 2.0
+- Copyright: Pivotal Software, Inc.
+- Website: https://spring.io/projects/spring-boot
+
+Spring Security
+- License: Apache License 2.0
+- Copyright: Pivotal Software, Inc.
+- Website: https://spring.io/projects/spring-security
+
+Spring Data JPA
+- License: Apache License 2.0
+- Copyright: Pivotal Software, Inc.
+- Website: https://spring.io/projects/spring-data-jpa
+
+H2 Database Engine
+- License: Mozilla Public License 2.0 or Eclipse Public License 1.0
+- Copyright: H2 Group
+- Website: https://www.h2database.com/
+
+Hibernate ORM
+- License: GNU Lesser General Public License 2.1
+- Copyright: Red Hat, Inc.
+- Website: https://hibernate.org/
+
+Project Lombok
+- License: MIT License
+- Copyright: Project Lombok
+- Website: https://projectlombok.org/
+
+Jackson JSON Processor
+- License: Apache License 2.0
+- Copyright: FasterXML, LLC
+- Website: https://github.com/FasterXML/jackson
+
+JUnit Testing Framework
+- License: Eclipse Public License 2.0
+- Copyright: JUnit Team
+- Website: https://junit.org/
+
+================================================================================
+
+RUST DEPENDENCIES:
+
+Actix Web Framework
+- License: MIT License or Apache License 2.0
+- Copyright: Actix Team
+- Website: https://actix.rs/
+
+Tokio Async Runtime
+- License: MIT License
+- Copyright: Tokio Contributors
+- Website: https://tokio.rs/
+
+Serde JSON Serialization
+- License: MIT License or Apache License 2.0
+- Copyright: Serde Developers
+- Website: https://serde.rs/
+
+JSON Web Token (JWT)
+- License: MIT License
+- Copyright: Vincent Prouillet
+- Website: https://github.com/Keats/jsonwebtoken
+
+Argon2 Password Hashing
+- License: MIT License or Apache License 2.0
+- Copyright: RustCrypto Developers
+- Website: https://github.com/RustCrypto/password-hashes
+
+SQLx Database Toolkit
+- License: MIT License or Apache License 2.0
+- Copyright: SQLx Contributors
+- Website: https://github.com/launchbadge/sqlx
+
+Chrono Date/Time Library
+- License: MIT License or Apache License 2.0
+- Copyright: Chrono Developers
+- Website: https://github.com/chronotope/chrono
+
+================================================================================
+
+REACT/JAVASCRIPT DEPENDENCIES:
+
+React Library
+- License: MIT License
+- Copyright: Facebook, Inc.
+- Website: https://reactjs.org/
+
+Next.js Framework
+- License: MIT License
+- Copyright: Vercel, Inc.
+- Website: https://nextjs.org/
+
+React Router
+- License: MIT License
+- Copyright: React Training
+- Website: https://reactrouter.com/
+
+Axios HTTP Client
+- License: MIT License
+- Copyright: Matt Zabriskie
+- Website: https://axios-http.com/
+
+Tailwind CSS
+- License: MIT License
+- Copyright: Tailwind Labs, Inc.
+- Website: https://tailwindcss.com/
+
+Framer Motion
+- License: MIT License
+- Copyright: Framer B.V.
+- Website: https://www.framer.com/motion/
+
+React Hook Form
+- License: MIT License
+- Copyright: Bill Luo
+- Website: https://react-hook-form.com/
+
+React Query (TanStack Query)
+- License: MIT License
+- Copyright: Tanner Linsley
+- Website: https://tanstack.com/query/
+
+TypeScript
+- License: Apache License 2.0
+- Copyright: Microsoft Corporation
+- Website: https://www.typescriptlang.org/
+
+================================================================================
+
+BUILD TOOLS AND DEVELOPMENT DEPENDENCIES:
+
+Apache Maven
+- License: Apache License 2.0
+- Copyright: The Apache Software Foundation
+- Website: https://maven.apache.org/
+
+Node.js Runtime
+- License: MIT License
+- Copyright: Node.js Contributors
+- Website: https://nodejs.org/
+
+npm Package Manager
+- License: Artistic License 2.0
+- Copyright: npm, Inc.
+- Website: https://www.npmjs.com/
+
+Webpack Module Bundler
+- License: MIT License
+- Copyright: Tobias Koppers
+- Website: https://webpack.js.org/
+
+Babel JavaScript Compiler
+- License: MIT License
+- Copyright: Sebastian McKenzie
+- Website: https://babeljs.io/
+
+ESLint Code Linter
+- License: MIT License
+- Copyright: JS Foundation
+- Website: https://eslint.org/
+
+Prettier Code Formatter
+- License: MIT License
+- Copyright: James Long
+- Website: https://prettier.io/
+
+================================================================================
+
+DATABASE AND INFRASTRUCTURE:
+
+MongoDB Database
+- License: Server Side Public License (SSPL)
+- Copyright: MongoDB, Inc.
+- Website: https://www.mongodb.com/
+
+Docker Containerization
+- License: Apache License 2.0
+- Copyright: Docker, Inc.
+- Website: https://www.docker.com/
+
+Redis (if used)
+- License: BSD 3-Clause License
+- Copyright: Redis Ltd.
+- Website: https://redis.io/
+
+================================================================================
+
+FONTS AND ICONS:
+
+Lucide Icons
+- License: ISC License
+- Copyright: Lucide Contributors
+- Website: https://lucide.dev/
+
+Heroicons
+- License: MIT License
+- Copyright: Refactoring UI Inc.
+- Website: https://heroicons.com/
+
+Inter Font Family
+- License: SIL Open Font License 1.1
+- Copyright: Rasmus Andersson
+- Website: https://rsms.me/inter/
+
+================================================================================
+
+TESTING AND QUALITY ASSURANCE:
+
+Jest Testing Framework
+- License: MIT License
+- Copyright: Facebook, Inc.
+- Website: https://jestjs.io/
+
+React Testing Library
+- License: MIT License
+- Copyright: Kent C. Dodds
+- Website: https://testing-library.com/
+
+Postman API Testing
+- License: Proprietary (Free for personal use)
+- Copyright: Postman, Inc.
+- Website: https://www.postman.com/
+
+================================================================================
+
+ADDITIONAL ACKNOWLEDGMENTS:
+
+We would like to thank the following communities and organizations:
+
+- The Open Source Initiative (OSI) for promoting open-source software
+- GitHub for providing a platform for collaborative development
+- Stack Overflow community for development support and guidance
+- Mozilla Developer Network (MDN) for comprehensive web documentation
+- Oracle Corporation for the Java Development Kit (JDK)
+- The Rust Foundation for the Rust programming language
+- The Apache Software Foundation for numerous open-source projects
+- The Eclipse Foundation for IDE and development tools
+- JetBrains for IntelliJ IDEA Community Edition
+- Microsoft for Visual Studio Code
+- The Linux Foundation for supporting open-source projects
+
+================================================================================
+
+USAGE GUIDELINES:
+
+1. ATTRIBUTION: When using this software, please maintain the copyright
+   notices and license information.
+
+2. MODIFICATIONS: You are free to modify the software for your needs.
+   Consider contributing improvements back to the community.
+
+3. DISTRIBUTION: When distributing modified versions, please clearly
+   indicate the changes made and maintain the original license.
+
+4. COMMERCIAL USE: This software may be used for commercial purposes
+   under the terms of the MIT License.
+
+5. SUPPORT: This software is provided "as-is" without warranty.
+   Community support is available through GitHub issues and discussions.
+
+================================================================================
+
+SECURITY CONSIDERATIONS:
+
+This software includes security features but should be properly configured
+for production use:
+
+- Change default API keys and passwords
+- Use HTTPS in production environments
+- Regularly update dependencies for security patches
+- Follow security best practices for deployment
+- Conduct security audits as appropriate for your use case
+
+================================================================================
+
+CONTRIBUTION GUIDELINES:
+
+We welcome contributions to this project. By contributing, you agree to:
+
+- License your contributions under the same MIT License
+- Follow the project's coding standards and guidelines
+- Respect the intellectual property rights of others
+- Provide constructive feedback and maintain professional conduct
+
+================================================================================
+
+CONTACT INFORMATION:
+
+For questions about licensing or to report license compliance issues:
+- Create an issue on the project's GitHub repository
+- Contact the project maintainers through appropriate channels
+- Refer to the project's README.md for support information
+
+================================================================================
+
+VERSION INFORMATION:
+
+License Version: 1.0
+Last Updated: October 6, 2025
+Project Version: 0.0.1-SNAPSHOT
+
+This license file applies to all source code, documentation, and associated
+files in the Student Management System project repository.
+
+================================================================================
+
+END OF LICENSE
